@@ -1,0 +1,26 @@
+{
+  "schema": "quotespring.feed.v1",
+  "updated_at": "2026-12-10T08:43:18Z",
+  "license": "CC0-1.0",
+  "files": [
+    {
+      "name": "crypto.jsonl",
+      "records": 34,
+      "sha256": "2c9a152728697858d33a14765951b6989ad9cd61bf52877b4bbacc736c578a19",
+      "bytes": 6315
+    },
+    {
+      "name": "us_insiders.jsonl",
+      "records": 20,
+      "sha256": "4b6e029578eddeb2897d413b6c1ca5e1cc70d13636cc8d3b0b82832bc1597d59",
+      "bytes": 4672
+    },
+    {
+      "name": "metals.jsonl",
+      "records": 10,
+      "sha256": "7b794d2e721c0c334e01ad84a52b4a87b5529552d7dfcd595699406c4c337d99",
+      "bytes": 793
+    }
+  ],
+  "note": "Open Quotes Feed — public-domain compilation of market facts from public blockchains and open government sources. Consume via git raw URL or local clone. Free public RPC endpoints are used; rate limits apply."
+}
