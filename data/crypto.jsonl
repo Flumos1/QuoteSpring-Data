@@ -22,3 +22,13 @@
 {"ts": "2026-12-07T15:21:44.355431+00:00", "asset": "WETH/USDT", "price": 1458.980573, "source": "ethereum_uniswap_v3", "license": "public blockchain data", "status": "RESEARCH_ONLY"}
 {"ts": "2026-12-07T15:21:44.355431+00:00", "asset": "WETH/DAI", "price": 1458.552186, "source": "ethereum_uniswap_v3", "license": "public blockchain data", "status": "RESEARCH_ONLY"}
 {"ts": "2026-12-07T15:21:44.355431+00:00", "asset": "WBTC/USDC", "price": 47280.403404, "source": "ethereum_uniswap_v3", "license": "public blockchain data", "status": "RESEARCH_ONLY"}
+{"ts": "2026-12-09T21:32:42.532481+00:00", "asset": "WETH/USDC", "price": 1502.864856, "source": "ethereum_uniswap_v3", "license": "public blockchain data", "status": "RESEARCH_ONLY"}
+{"ts": "2026-12-09T21:32:42.532481+00:00", "asset": "WETH/USDC 0.3%", "price": 1506.6374, "source": "ethereum_uniswap_v3", "license": "public blockchain data", "status": "RESEARCH_ONLY"}
+{"ts": "2026-12-09T21:32:42.532481+00:00", "asset": "WETH/USDT", "price": 1503.344625, "source": "ethereum_uniswap_v3", "license": "public blockchain data", "status": "RESEARCH_ONLY"}
+{"ts": "2026-12-09T21:32:42.532481+00:00", "asset": "WETH/DAI", "price": 1506.787549, "source": "ethereum_uniswap_v3", "license": "public blockchain data", "status": "RESEARCH_ONLY"}
+{"ts": "2026-12-09T21:32:42.532481+00:00", "asset": "WBTC/USDC", "price": 50148.891306, "source": "ethereum_uniswap_v3", "license": "public blockchain data", "status": "RESEARCH_ONLY"}
+{"ts": "2026-12-10T00:29:32.049251+00:00", "asset": "WETH/USDC", "price": 1502.372137, "source": "ethereum_uniswap_v3", "license": "public blockchain data", "status": "RESEARCH_ONLY"}
+{"ts": "2026-12-10T00:29:32.049251+00:00", "asset": "WETH/USDC 0.3%", "price": 1504.642915, "source": "ethereum_uniswap_v3", "license": "public blockchain data", "status": "RESEARCH_ONLY"}
+{"ts": "2026-12-10T00:29:32.049251+00:00", "asset": "WETH/USDT", "price": 1502.635273, "source": "ethereum_uniswap_v3", "license": "public blockchain data", "status": "RESEARCH_ONLY"}
+{"ts": "2026-12-10T00:29:32.049251+00:00", "asset": "WETH/DAI", "price": 1504.808214, "source": "ethereum_uniswap_v3", "license": "public blockchain data", "status": "RESEARCH_ONLY"}
+{"ts": "2026-12-10T00:29:32.049251+00:00", "asset": "WBTC/USDC", "price": 50207.459017, "source": "ethereum_uniswap_v3", "license": "public blockchain data", "status": "RESEARCH_ONLY"}
