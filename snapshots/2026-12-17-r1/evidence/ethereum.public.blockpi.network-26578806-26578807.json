@@ -1,0 +1,56 @@
+{
+  "query": {
+    "id": 1,
+    "jsonrpc": "2.0",
+    "method": "eth_getLogs",
+    "params": [
+      {
+        "address": [
+          "0x11b815efb8f581194ae79006d24e0d814b7697f6",
+          "0x88e6a0c2ddd26feeb64f039a2c41296fcb3f5640"
+        ],
+        "fromBlock": "0x1958f76",
+        "toBlock": "0x1958f77",
+        "topics": [
+          "0xc42079f94a6350d7e6235f29174924f928cc2ac818eb64fed8004e115fbcca67"
+        ]
+      }
+    ]
+  },
+  "retrieved_at": "2026-12-17T16:03:37.559636+00:00",
+  "selected_logs": [
+    {
+      "address": "0x11b815efb8f581194ae79006d24e0d814b7697f6",
+      "blockHash": "0x147ca1f9dfdedc4ad0befadcba95e923fbc84ec1b1e205e09aeb54c33e357773",
+      "blockNumber": "0x1958f76",
+      "blockTimestamp": "0x6b16bc57",
+      "data": "0xffffffffffffffffffffffffffffffffffffffffffffffffb5afa035de60dde600000000000000000000000000000000000000000000000000000001d1fc124f0000000000000000000000000000000000000000000280f7c6b2dac53b6f61190000000000000000000000000000000000000000000000000b5a457000231aebfffffffffffffffffffffffffffffffffffffffffffffffffffffffffffce53a",
+      "logIndex": "0xa",
+      "removed": false,
+      "topics": [
+        "0xc42079f94a6350d7e6235f29174924f928cc2ac818eb64fed8004e115fbcca67",
+        "0x000000000000000000000000111f686ff7e5361e87d632376a82d894a33fdcd4",
+        "0x000000000000000000000000111f686ff7e5361e87d632376a82d894a33fdcd4"
+      ],
+      "transactionHash": "0x271838dc122da7158c2e9fb87a2e61a37d825e16b2c121b4c843b742cdbbfdc5",
+      "transactionIndex": "0x2"
+    },
+    {
+      "address": "0x88e6a0c2ddd26feeb64f039a2c41296fcb3f5640",
+      "blockHash": "0x410c8d73e59ea2327a7fe8c6315f7ccce1c5d12a45529395962ae87d3b414657",
+      "blockNumber": "0x1958f77",
+      "blockTimestamp": "0x6b16bc63",
+      "data": "0xfffffffffffffffffffffffffffffffffffffffffffffffffffffffff9d9193900000000000000000000000000000000000000000000000000fb68f4da6908000000000000000000000000000000000000006641ffb317afea9cb7101d6facf30000000000000000000000000000000000000000000000000ed8dbbcc816e1440000000000000000000000000000000000000000000000000000000000031ac7",
+      "logIndex": "0x23e",
+      "removed": false,
+      "topics": [
+        "0xc42079f94a6350d7e6235f29174924f928cc2ac818eb64fed8004e115fbcca67",
+        "0x0000000000000000000000006487986a78b126538746937fbd25516971129b3a",
+        "0x0000000000000000000000006487986a78b126538746937fbd25516971129b3a"
+      ],
+      "transactionHash": "0x616c5a50cf648ca0d6999c2cc2eba52c37cf2e2da6568b5c876673faa2a5a352",
+      "transactionIndex": "0x163"
+    }
+  ],
+  "source": "https://ethereum.public.blockpi.network/v1/rpc/public"
+}

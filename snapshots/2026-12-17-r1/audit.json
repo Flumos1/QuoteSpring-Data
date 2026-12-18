@@ -1,0 +1,80 @@
+{
+  "admission": false,
+  "api_sha256": "39af8e81d0f4790be6b22669b4048686f8d48d7c7ab28d48880d7911ea50ec66",
+  "base_sha256_lf": {
+    "bonds.jsonl": "c8809c02301c81b96ecd27df439eb8a92d191dac6b0c8587e4644306c7fb18eb",
+    "crypto.jsonl": "b88a495e743dbc37e11b6cccde273e26eb82f65f43726d89ceada0eb87f53817",
+    "fx.jsonl": "418434253179fe8fc70b5fb4ca3f16d73018d665943e6400a7c9b55ea3c99e3d",
+    "metals.jsonl": "ca55871c20913bec7f673debdea445b8c05b81432f7ae8c2531a4045ca924d89",
+    "us_insiders.jsonl": "fc489fd0f7c91af704c09c78c640d81e3c483e44062c57ecd63ba68bb7b9ec5b"
+  },
+  "changes": [
+    {
+      "archives": [
+        "https://eth.drpc.org",
+        "https://ethereum.public.blockpi.network/v1/rpc/public"
+      ],
+      "asset": "WETH/USDT",
+      "block": 26578800,
+      "corrected": 1456.249617,
+      "input_line": 3,
+      "log_index": 284,
+      "observed_before_revision": 6.866954595778325e+20,
+      "tx": "0x20e2a1845811a0852d92d2ad11d9a8904f694bae5ce024dcf69dde9e8973901a"
+    },
+    {
+      "archives": [
+        "https://eth.drpc.org",
+        "https://ethereum.public.blockpi.network/v1/rpc/public"
+      ],
+      "asset": "WBTC/USDC",
+      "block": 26578793,
+      "corrected": 46694.342207,
+      "input_line": 5,
+      "log_index": 116,
+      "observed_before_revision": 0.214159,
+      "tx": "0x225227a0ccf101cf09e8441f56709e1447b9f93ae13c3e7871df425040517677"
+    }
+  ],
+  "checked_at": "2026-12-17T16:04:55.874509+00:00",
+  "collector_rows": 35,
+  "collector_sha256_lf": "4c3d28119cfef0f36f4b00dec01156f34a3794b1dcf62bc121881172c33388bb",
+  "evidence_sha256": {
+    "eth.drpc.org-26578773-26578800.json": "4b7cc0eca4264ca5e2181199280554f603de4f3cde55f61542fc3e1d682c3c72",
+    "eth.drpc.org-26578806-26578807.json": "b81d366fef4ae29dddadccb945d871aa404a549de7a7e378b5718a74bae88fe2",
+    "eth.drpc.org-26578864-26578868.json": "88b450e61bde49e08c0a0de411f5e4c253311a445e1317ab585ad9738e51a863",
+    "eth.drpc.org-26579038-26579094.json": "3ce5e39e86faf5f745bdd8459f469ea6ec7db9eb2e7452ff9a11a1993476a8a0",
+    "ethereum.public.blockpi.network-26578773-26578800.json": "509c36e34daedf9ecf0591378548975e38e11cf744c4f05ec546d8d2c4e60540",
+    "ethereum.public.blockpi.network-26578806-26578807.json": "baa8d0806537aca0eb02d5ee35ee09a662adab0f2dc7d58363889f837ebd314d",
+    "ethereum.public.blockpi.network-26578864-26578868.json": "6049cd274f87efe1f5131effbe3888d65a71c952840a950810575c6731e98011",
+    "ethereum.public.blockpi.network-26579038-26579094.json": "a0ba1aeb8b5716f35ad18663af920c3f1788ebcf8fea056f1768312aa37f6ec2",
+    "ethereum.public.blockpi.network-26579181-26579204.json": "4d815babdadf282df612054296238a9cd32db758146d523b4d142dca281ba61e",
+    "ethereum.public.blockpi.network-26595331-26595335.json": "4501dee7ecd1c602b6cafe3f1e4a6de08745da891fdd24e31036bd3f29b4a83c",
+    "ethereum.public.blockpi.network-26596191-26596214.json": "279451f67fb86a8de4a91746b80736e528c5895f1f5c43785a3ea5c9d5ae8c93",
+    "rpc.mevblocker.io-26579181-26579204.json": "4cb70b148b185857296695ee9c9b91e1df4b8b6ee02133c1278d1d61b2915bf6",
+    "rpc.mevblocker.io-26595331-26595335.json": "5ac27b78e3a4d4d77b88b3a4d20a9b538a068fef46ae095fb2536e95b6ba48d1",
+    "rpc.mevblocker.io-26596191-26596214.json": "86ba6a47fe8003eb6fc7b28861b354c6490414b673241a695ec5827f4c54fb22"
+  },
+  "manifest_sha256": "af8cdc15e5792b9146666c580ecb00d68fe60bb7da232b47e673eeb050e6974d",
+  "min_archives_per_event": 2,
+  "pit_usable": false,
+  "repeated_lines": [
+    7,
+    9,
+    10,
+    12,
+    14,
+    15
+  ],
+  "schema": "quotespring.reconciliation.v1",
+  "scope": "Only crypto events revalidated. The four other groups retain their historical dates.",
+  "selection": "Final canonical Swap by log index per pool and block. ts is block time.",
+  "started_before_event": [
+    13,
+    23,
+    28
+  ],
+  "status": "RESEARCH_ONLY",
+  "time_note": "Only batch start was recorded, so historical data availability is unknown.",
+  "unique_quotes": 29
+}

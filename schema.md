@@ -6,7 +6,9 @@
 |---|---|---|
 | ts | ISO 8601 | момент сбора |
 | asset | string | пара (WETH/USDC, WBTC/USDC) |
-| price | float | цена в USD (quote) |
+| price | float | цена в единицах валюты котировки |
+| pool | string | адрес пула, обязателен в новых выпусках |
+| block | int | номер блока, обязателен в новых выпусках |
 | source | string | `ethereum_uniswap_v3` |
 | license | string | `public blockchain data` |
 | status | string | `RESEARCH_ONLY` |
@@ -36,7 +38,16 @@
 | source | string | `worldbank_pinksheet` |
 | license | string | `CC BY 4.0` |
 
+В исторической версии у металлов отсутствуют поля источника и лицензии. В новых выгрузках к ним добавляется attribution с указанием World Bank Pink Sheet.
+
+## Валюты и облигации
+
+В fx.jsonl поля pair, rate, quote_direction, rate_day и release_date описывают пару, курс, направление котировки, день наблюдения и выпуск H.10. В bonds.jsonl поля date, tenor и yield_pct дают дату, срок и доходность в процентах. В обеих группах сохраняются source, license и attribution.
+
 ## Целостность
+
+Новые файлы записывают в UTF-8 с LF. Оба манифеста должны ссылаться на одни и те же байты. [Ограничения исторического выпуска](START_HERE.md).
+
 
 `manifest.json` содержит SHA-256 каждого файла:
 

@@ -1,0 +1,5 @@
+data/*.jsonl text eol=lf
+data/manifest.json text eol=lf
+data/api/index.json text eol=lf
+snapshots/**/*.json text eol=lf
+snapshots/**/*.jsonl text eol=lf
